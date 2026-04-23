@@ -244,3 +244,4 @@ MIT — see [LICENSE](LICENSE).
 
 Built as a learning project for MSc coursework (Semester 4, NGS module).
 Feedback and PRs welcome.
+# NGS_PIPELINE
