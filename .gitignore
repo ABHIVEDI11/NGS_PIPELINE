@@ -1,0 +1,64 @@
+# =============================================================================
+#  Pipeline outputs - too large / regeneratable - do NOT commit
+# =============================================================================
+
+# Raw reads
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+
+# Alignments
+*.bam
+*.bam.bai
+*.bai
+*.cram
+*.sam
+
+# Reference + indices
+*.fna
+*.fna.amb
+*.fna.ann
+*.fna.bwt
+*.fna.pac
+*.fna.sa
+*.fna.fai
+*.fa
+*.fasta
+*.dict
+*.gb
+*.gbk
+*.gff
+*.gtf
+
+# Full run outputs (keep only example_results/, which is curated)
+/multi_prj/
+/results_*/
+/post_results/
+/mtb_analysis/01_snpeff_Mtb955/
+/mtb_analysis/02_maf/
+/mtb_analysis/logs/
+
+# SnpEff data
+data/
+snpEff.config.bak
+
+# Logs
+*.log
+logs/
+
+# Editor / OS junk
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Python / R caches
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Ruserdata
